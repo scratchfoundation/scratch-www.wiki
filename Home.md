@@ -21,7 +21,7 @@ Advanced Topics forum on Scratch (like Topics, but more complex-y)
 
 ### I wanna contribute! ###
 Sweet! Here are some ways you can contribute:
-* [Report bugs](#)
+* [Report bugs](https://github.com/LLK/scratch-www/wiki/Reporting-Bugs)
 * [Work on bugs](#)
 
 
