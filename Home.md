@@ -28,4 +28,4 @@ Sweet! Here are some ways you can contribute:
 We’re currently building Scratch using [React](https://facebook.github.io/react/) and [SCSS](http://sass-lang.com/documentation/file.SASS_REFERENCE.html). Here are some resources to help you get acquainted with how we’re working on the Scratch codebase:
 * [Style Guide](https://github.com/LLK/scratch-www/wiki/Style-Guide)
 * [Testing Guide](#)
-* [Localization Guide](#)
+* [Localization Guide](https://github.com/LLK/scratch-www/wiki/Localization-Guide)
