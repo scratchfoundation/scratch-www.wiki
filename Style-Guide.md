@@ -18,3 +18,6 @@ If you are encountering yourself using specific formats more than once in a numb
 We use [ESLint](http://eslint.org/index.html) to maintain formatting in our Javascript/JSX files. To understand the rules that we have put in place for our linter, please see our `.eslintrc` file, which prescribes them. ESLint is [easy to integrate with many text editors and IDEs](http://eslint.org/docs/user-guide/integrations).
 
 Please use camelcase for naming multi-word variables, rather than underscores.
+
+#### Docstrings and comments ####
+It is best practice to include docstrings with any new methods to describe what they do, and how. We generally try to use the [jsdoc](http://usejsdoc.org/about-getting-started.html) conventions for docstrings. You may notice a lack of docstrings in many areas of the repo – please feel free to add some if you are working on an existing method that might not have any :).
