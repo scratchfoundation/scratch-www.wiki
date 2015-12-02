@@ -9,6 +9,9 @@ Awesome! You have a bug you want to work on! Here is the general, step-wise work
 3. Create a new branch from master
   * The branch should have a descriptive name. For bug fixes, the general convention we use for branch names is `issue/gh<issue-number>-<bug-title>`, where `issue_number` refers to the github issue it’s addressing, and `bug-title` is no more than a few words describing the bug (and connected by dashes).
 4. Work on the bug in the separate branch
+5. Assign yourself to the bug in the [issues](https://github.com/LLK/scratch-www/issues) section of the repo.
+
+If you are working on a bug, and are running into some trouble with it, please don't hesitate reach out for help! We have a label specifically for this – `help wanted`. If you mark an issue you are working on with this label, then one of the Scratch Team members will reach out to you as soon as we can to see if we can be of any assistance!
 
 NOTE: the scratch-www repo makes use of [Gitflow](https://guides.github.com/introduction/flow/) as our workflow for code contribution.
 
@@ -54,14 +57,14 @@ Here's an example PR Title and description:
   * [![](https://avatars.githubusercontent.com/u/1512021?v=3&s=30)](https://github.com/rschamp) [rschamp](https://github.com/rschamp)
   * [![](https://avatars.githubusercontent.com/u/1815772?v=3&s=30)](https://github.com/mewtaylor) [mewtaylor](https://github.com/mewtaylor)
 
-**PR Review**
+### Pull Request Review ###
 
 Once the PR is submitted, the responsibility falls with the Scratch Team to review it and get back to you. If we do not respond in a reasonable amount of time (within 1 week), then feel free to leave a comment for the assignee to ping us :).
 
 If the PR looks good, we will set the PR’s label to `pr - good to merge` and pull it into the `develop` branch to be tested in our staging environment. If we have some questions/comments/suggestions for you, we’ll instead set the PR’s label to `pr - needs work` and assign you to the PR until you have a chance to address what we brought up. Once they have been resolved, either via discussion or a new commit, assign the PR back to the Scratch Team member for review again.
 
 
-**PR Acceptance**
+### Pull Request Acceptance ###
 
 Now we can close the bug associated with the PR! [YAAAAS](https://vine.co/v/Ob3EUW7zwvi)
 We will continue to do end-user testing on the PR once it’s merged into our staging environment, and re-open 
