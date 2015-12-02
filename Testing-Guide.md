@@ -11,6 +11,7 @@ We currently support the following browsers in scratch-www:
 
 #### Browser Testing your own bugfix ####
 When submitting a bugfix PR, make sure you test it on a browser to confirm it's working for you locally first. We recommend testing on at least 2-3 browsers before submitting a PR, if possible. The exceptions to this rule would be if:
+
 1. You do not have access to more than one browser
 2. The bugfix is browser-specific (i.e. addressing a problem that only occurs on one browser anyway)
 
@@ -24,6 +25,7 @@ When submitting a PR, check to see if it is possible to add a test for the fix. 
 
 #### Our Testing Infrastructure ####
 We use [tap](https://www.npmjs.com/package/tap) as our testing library. All of our unit tests are contained within a top-level directory called `test/`. Within test, there are three subdirectories, each for a different type of test:
+
 * `unit/` – test scripts for individual pieces of code that do one thing and one thing only (low level tests)
 * `functional/` – test scripts for methods that may involve multiple units of code (mid level tests)
 * `integration/` – test scripts for end-to-end functionality of a feature or component (high level tests)
