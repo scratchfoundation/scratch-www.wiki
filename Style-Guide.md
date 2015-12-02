@@ -1,7 +1,7 @@
 The scratch-www codebase is, for the most part, divided into two sections – 
 
-* Views – specific, unique pages of Scratch
-* Components – reusable pieces of code that are used/implemented in multiple pages or multiple other components
+* [Views](https://github.com/LLK/scratch-www/wiki/Repo-Map#views) – specific, unique pages of Scratch
+* [Components](https://github.com/LLK/scratch-www/wiki/Repo-Map#components) – reusable pieces of code that are used/implemented in multiple pages or multiple other components
 
 Our SCSS and JSX files are tightly coupled – each component/view is a directory containing both the React code and the styling for that specific item.
 
