@@ -24,7 +24,7 @@ Advanced Topics forum on Scratch (like Topics, but more complex-y)
 Sweet! Here are some ways you can contribute:
 * [Report bugs](https://github.com/LLK/scratch-www/wiki/Reporting-Bugs)
 * [Work on bugs](https://github.com/LLK/scratch-www/wiki/Workflow-for-Repo-Contributions)
-  * Make sure to check out how to [assign yourself bugs](https://github.com/LLK/scratch-www/wiki/Repo-Map) too.
+  * Make sure to check out how to [assign yourself bugs](https://github.com/LLK/scratch-www/wiki/Assigning-Yourself-Bugs) too.
 
 
 We’re currently building Scratch using [React](https://facebook.github.io/react/) and [SCSS](http://sass-lang.com/documentation/file.SASS_REFERENCE.html). Here are some resources to help you get acquainted with how we’re working on the Scratch codebase:
