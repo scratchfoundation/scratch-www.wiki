@@ -15,3 +15,6 @@
 * How does navigation bar looks in other languages?
 
 -----------------------
+
+### Profile Page
+### 
