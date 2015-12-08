@@ -13,3 +13,5 @@
 * Can you signout?
 * Can you navigate to profile via login drop down menu?
 * How does navigation bar looks in other languages?
+
+-----------------------
