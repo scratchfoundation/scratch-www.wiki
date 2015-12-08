@@ -21,7 +21,9 @@ Advanced Topics forum on Scratch (like Topics, but more complex-y)
 
 
 ### I wanna contribute! ###
-Sweet! Here are some ways you can contribute:
+![Sweet!](<iframe src="//giphy.com/embed/9w9Bpoiddg72U" width="480" height="266" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="http://giphy.com/gifs/excited-illustrated-awesome-9w9Bpoiddg72U">via GIPHY</a></p>) 
+
+Here are some ways you can contribute:
 * [Report bugs](https://github.com/LLK/scratch-www/wiki/Reporting-Bugs)
 * [Work on bugs](https://github.com/LLK/scratch-www/wiki/Workflow-for-Repo-Contributions)
   * Make sure to check out how to [assign yourself bugs](https://github.com/LLK/scratch-www/wiki/Assigning-Yourself-Bugs) too.
