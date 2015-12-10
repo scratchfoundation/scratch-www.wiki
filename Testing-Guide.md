@@ -19,16 +19,16 @@ When submitting a bugfix PR, make sure you test it on a browser to confirm it's 
 One of the other things that you can do in this repo that is incredibly helpful is perform QA on other people's bug fixes locally (i.e. testing that the fixes work for you, and that it doesn't adversely affect other parts of the website). If testing locally, we recommend testing on at least 3 browsers – all 5 if possible. The exceptions to this rule would be if the bugfix is browser-specific.
 
 When testing in the browser, it's important to make sure that, in addition to the bugfix working properly, no other existing parts of the site are adversely affected by the code changes. In general, it's a good idea to also test other parts of the site that are related to the bugfix itself. If you're trying to figure out what parts of the site to take a look at, here's a handy dandy list of current areas of the website, broken down by unique user experience:
-* Navigation bar
-* Messages
-* Homepage Rows
-* Login
-* Registration
-* Languages
-* My Stuff
-* Project Page
-* Profile Page
-* Explore
+* [Navigation bar] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#navigation-bar) 
+* [Messages] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#messages)
+* [Homepage Rows] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#homepage-rows)
+* [Login] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#login)
+* [Registration](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#registration)
+* [Languages](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#languages)
+* [My Stuff](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#my-stuff)
+* [Project Page](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#project-page)
+* [Profile Page](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#profile-page)
+* [Explore](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#explore)
 
 ### Functional Tests ###
 Writing functional test scripts are incredibly helpful for us with bug fixes, as they can help to isolate problems that might arise during QA to specific areas of the website, especially between functional components and browser interactions. 
