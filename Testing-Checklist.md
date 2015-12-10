@@ -34,6 +34,7 @@
 * Does the "Studios I am Following" carousel look ok?
 * Does the "Studios I Curate" carousel look ok?
 * Do existing profiles look ok especially those with characters like & ' ?
+
 -----------------------
 ### Messages
 * Are you seeing the correct notification number?
@@ -59,6 +60,7 @@ custom row
 * Does Latest News look ok?
 * Loving a project shows up in the projects loved by followers row?
 * Does homepage look ok for users with - in their name?
+
 -----------------------
 ### Login
 * Can you login?
@@ -84,6 +86,7 @@ custom row
 * Can you register on pages other than the homepage, like the editor, or profile page? 
 * After registration, can you interact on scratch?
 * Can you logout after registration?
+
 -----------------------
 ### Languages
 Choose 3 languages and perform the following checklist:
@@ -92,10 +95,12 @@ Choose 3 languages and perform the following checklist:
 * Go to delete account page. Does it look ok?
 * See if navigation bar, time stamps look ok
 * Go to help page and see if it looks ok. Check out the cards and help documents. 
-* Go to the editor. Does it remember the language you chose
+* Go to the editor. Does it remember the language you chose?
 * Do the tips window reflect the language? 
 * Try RTL like hebrew or arabic. Does the tips window look ok?
-* Can you explore in diff languages , do projects look ok logged in
+* Can you explore in different language? 
+* Do projects look ok logged in?
+
 -----------------------
 ### My Stuff
 * Can you view your projects?
@@ -112,7 +117,7 @@ Choose 3 languages and perform the following checklist:
 * Can not add external links in Comments description and notes
 * Can add links to projects in scratch in Comments description and notes
 * Can you add & ' or # in project comments description or title?
-* Can you inject <script> or html in project comments description or title?
+* Can you inject script or html in project comments description or title?
 * Does a user get informed when someone comments on their project?
 * Can you reply to a comment
 * Can you reply to a reply
