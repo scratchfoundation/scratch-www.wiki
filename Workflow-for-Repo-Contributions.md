@@ -66,7 +66,7 @@ If the PR looks good, we will set the PR’s label to `pr - good to merge` and p
 
 ### Pull Request Acceptance ###
 
-Now we can close the bug associated with the PR! [YAAAAS](https://vine.co/v/Ob3EUW7zwvi)
-We will continue to do end-user testing on the PR once it’s merged into our staging environment, and re-open 
+Now we can close the bug associated with the PR! [YAAAAS](https://vine.co/v/Ob3EUW7zwvi)!
+We will continue to do end-user testing on the PR once it’s merged into our staging environment, and re-open.
 
 ![](http://i.giphy.com/qs6OPukDxRyow.gif)
