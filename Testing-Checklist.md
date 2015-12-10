@@ -25,7 +25,7 @@
 * Try the above "update profile" actions in every order you can think of
 * After replacing avatar and refreshing, all avatars show updated version [within 10 minutes]
 * Can click "view-all" links to view all
-* Can you inject "<script>" or html in Profile comments description or title?
+* Can you inject script or html in Profile comments description or title?
 * Can you add & ' or # in Profile comments description or title?
 * Does the followers carousel look ok
 * Does the following carousel look ok
