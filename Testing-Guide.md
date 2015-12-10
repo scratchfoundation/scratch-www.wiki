@@ -25,10 +25,7 @@ When testing in the browser, it's important to make sure that, in addition to th
 * [Login] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#login)
 * [Registration](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#registration)
 * [Languages](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#languages)
-* [My Stuff](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#my-stuff)
-* [Project Page](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#project-page)
-* [Profile Page](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#profile-page)
-* [Explore](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#explore)
+
 
 ### Functional Tests ###
 Writing functional test scripts are incredibly helpful for us with bug fixes, as they can help to isolate problems that might arise during QA to specific areas of the website, especially between functional components and browser interactions. 
