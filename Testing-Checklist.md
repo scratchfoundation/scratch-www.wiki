@@ -28,12 +28,12 @@
 * Can you inject script or html in Profile comments description or title?
 * Can you add & ' or # in Profile comments description or title?
 * Does the followers carousel look ok
-* Does the following carousel look ok
-* Does the shared project carousel look ok
-* Does the Favourite projects carousel look ok
-* Does the studios i am following carousel look ok
-* Does the Studios I Curate carousel look ok
-* Do existing profiles look ok especially those with characters like & ' ;
+* Do the following carousels look ok?
+* Does the "Shared Project" carousel look ok?
+* Does the "Favourite Projects" carousel look ok?
+* Does the "Studios I am Following" carousel look ok?
+* Does the "Studios I Curate" carousel look ok?
+* Do existing profiles look ok especially those with characters like & ' ?
 -----------------------
 ### Messages
 * Are you seeing the correct notification number?
