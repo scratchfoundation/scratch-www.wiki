@@ -145,4 +145,3 @@ Choose 3 languages and perform the following checklist:
 * Does Explore Music work? Shared , Past xx days 
 * Does Explore Stories work? Shared , Past xx days 
 * Can you explore by languages?
------------------------
