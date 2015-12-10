@@ -75,7 +75,6 @@ Choose 3 languages and perform the following checklist:
 * Go to help page and see if it looks ok. Check out the cards and help documents. 
 * Go to the editor. Does it remember the language you chose?
 * Do the tips window reflect the language? 
-* Try RTL like hebrew or arabic. Does the tips window look ok?
 * Can you explore in different language? 
 * Do projects look ok logged in?
 
