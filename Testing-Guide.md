@@ -16,9 +16,9 @@ When submitting a bugfix PR, make sure you test it on a browser to confirm it's 
 2. The bugfix is browser-specific (i.e. addressing a problem that only occurs on one browser anyway)
 
 #### Browser Testing another person's bugfix ####
-One of the other things that you can do in this repo that is incredibly helpful is perform QA on other people's bug fixes locally (i.e. testing that the fixes work for you, and that it doesn't adversely affect other parts of the website). If testing locally, we recommend testing on at least 3 browsers – all 5 if possible. The exceptions to this rule would be if the bugfix is browser-specific.
+One of the other things that you can do in this repo that is incredibly helpful is perform QA on other people's bug fixes locally (i.e. testing that a fix works for you, and that it doesn't adversely affect other parts of the website). If testing locally, we recommend testing on at least 3 browsers – all 5 if possible. The exceptions to this rule would be if the bugfix is browser-specific.
 
-When testing in the browser, it's important to make sure that, in addition to the bug fix working properly, no other existing parts of the site are adversely affected by the code changes. In general, it's a good idea to also test other parts of the site that are related to the bugfix itself. If you're trying to figure out what parts of the site to take a look at, here's a handy dandy list of current areas of the website handled by this repo, broken down by unique user experience:
+When testing in the browser, it's important to make sure that, in addition to the bug fix working properly, no other existing parts of the site that are adjacent to the bug fix are adversely affected by the code changes. If you're trying to figure out what parts of the site to take a look at, here's a handy dandy list of current areas of the website handled by this repo, broken down by unique user experience:
 * [Navigation bar] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#navigation-bar) 
 * [Messages] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#messages)
 * [Homepage Rows] (https://github.com/LLK/scratch-www/wiki/Testing-Checklist#homepage-rows)
@@ -26,7 +26,7 @@ When testing in the browser, it's important to make sure that, in addition to th
 * [Registration](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#registration)
 * [Languages](https://github.com/LLK/scratch-www/wiki/Testing-Checklist#languages)
 
-If you encounter bugs in one of these areas when testing a bug fix, make sure to leave a comment describing how to replicate the bug on the original Pull Request for the bug fix.
+If a bug fix is for a specific area, make sure to test all of the functionality for that particular area as described in each of those sections. If you encounter bugs in one of these areas when testing a bug fix, make sure to leave a comment describing how to replicate the bug on the original Pull Request for the bug fix.
 
 ### Functional Tests ###
 Writing functional test scripts are incredibly helpful for us with bug fixes, as they can help to isolate problems that might arise during QA to specific areas of the website, especially between functional components and browser interactions. 
