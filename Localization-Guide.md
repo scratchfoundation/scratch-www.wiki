@@ -64,4 +64,6 @@ The brief description should not be longer than 4 words total, and if it is more
 So, for the word “About” it might look like:
 `id: ‘general.about’`
 
+***
+
 *If you are interested in becoming a translator for Scratch, please visit our localization portal at http://translate.scratch.mit.edu/.
