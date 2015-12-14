@@ -32,4 +32,4 @@ The body of the bug report should contain the following information:
 
 With this information, we can assess how much of an impact the bug is having on users, and determine the priority with which it should be addressed.
 
-* *Bonus bug points* are completely arbitrary and lack any intrinsic value. But don't tell @mewtaylor that.
+\* *Bonus bug points* are completely arbitrary and lack any intrinsic value. But don't tell @mewtaylor that.
