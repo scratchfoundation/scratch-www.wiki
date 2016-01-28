@@ -5,8 +5,8 @@ Feature development in scratch-www is currently reserved for Scratch Team member
 Awesome! You have a bug you want to work on! Here is the general, step-wise workflow for fixing and a bug, and getting it merged into the scratch-www codebase:
 
 1. Make sure you have a [fork](https://help.github.com/articles/fork-a-repo/) of the scratch-www repo to work off of
-2. Switch to the `master` branch of scratch-www, and pull down the latest changes from [upstream](https://github.com/LLK/scratch-www)
-3. Create a new branch from master
+2. Switch to the `develop` branch of scratch-www, and pull down the latest changes from [upstream](https://github.com/LLK/scratch-www)
+3. Create a new branch from `develop`
   * The branch should have a descriptive name. For bug fixes, the general convention we use for branch names is `issue/gh<issue-number>-<bug-title>`, where `issue_number` refers to the github issue it’s addressing, and `bug-title` is no more than a few words describing the bug (and connected by dashes).
 4. Work on the bug in the separate branch
 5. Assign yourself to the bug in the [issues](https://github.com/LLK/scratch-www/issues) section of the repo.
