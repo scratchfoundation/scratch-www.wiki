@@ -1,8 +1,12 @@
 Reporting bugs is one of the most helpful things you can do for Scratch. The more bugs we know about, the more bugs we can fix!
 
-It is important, when reporting bugs, to do so in a way that is clearly defined and easy to reproduce. If you encounter a bug on Scratch, here are some important steps to take when opening an issue for it on this repo:
+**If you think the bug is a security issue, please send an email to [help@scratch.mit.edu](mailto:help@scratch.mit.edu) instead of reporting the bug on this repo. Please include the text "[SECURITY]" in the subject line too.**
+
+Otherwise, see below!
 
 ***
+
+It is important, when reporting bugs, to do so in a way that is clearly defined and easy to reproduce. If you encounter a bug on Scratch, here are some important steps to take when opening an issue for it on this repo:
 
 #### 1. Make sure you can reproduce the bug ####
 
