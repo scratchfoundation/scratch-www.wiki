@@ -32,7 +32,7 @@ The body of the bug report should contain the following information:
     * Bonus bug points* if this includes testing on multiple browsers
   * Steps to reproduce the bug – the more detailed and explicit the steps are, the better
 
-#### 3. Label the bug as “needs triage” – that way the ST can take a looksy :) ####
+#### 3. Label the bug as “needs-triage” – that way the ST can take a looksy :) ####
 
 With this information, we can assess how much of an impact the bug is having on users, and determine the priority with which it should be addressed.
 
