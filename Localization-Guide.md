@@ -38,7 +38,7 @@ var HitchhikersGalaxyGuide = React.createClass({
 });
 ```
 
-And we'd then add the string that is to be displayed into our template localization file, called `en.json`:
+And we'd then add the string that is to be displayed into our template localization file, called `l10n.json`:
 ```
 {
     .
@@ -51,6 +51,11 @@ And we'd then add the string that is to be displayed into our template localizat
 }
 ```
 Adding it to the template file ensures that when messages are loaded into the react component, this one will be found by the id check for `info.DouglasAdamsQuote`.
+
+You may notice that there are multiple files called `l10n.json` in this src directory. This is done to ensure that only the relevant strings for a view are loaded onto that page for localization at request time. The basic structure of our l10n files is as follows:
+* `/src/l10n.json` – contains general strings that are re-used in multiple parts of the site.
+* `/src/views/:<viewName>/l10n.json` – contains strings specific to the view of `viewName` (such as `splash`, or `about`).
+Only views should have `l10n.json` files in them – components should not.
 
 We occasionally use some of the other react-intl components/methods – `formatMessage()`, `FormattedHTMLMessage`, or `FormattedRelative` – but they are not as likely to be used (more information on them is available [at react-intl](https://github.com/yahoo/react-intl/releases/tag/v2.0.0-beta-1)).
 
