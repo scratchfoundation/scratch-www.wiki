@@ -7,8 +7,8 @@ Each standalone page that can be visited on the site
 
 * `splash` – site homepage
 * `hoc` – Hour of Code activity page
-* `about` – /about/ page (*IN DEVELOPMENT*)
-* `credits` – /credits/ page (*IN DEVELOPMENT*)
+* `about` – /about/ page
+* `credits` – /credits/ page
 * `for_parents` – /parents/ page (*IN DEVELOPMENT*)
 * `for_educators` – /educators/ page (*IN DEVELOPMENT*)
 
