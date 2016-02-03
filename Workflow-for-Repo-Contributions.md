@@ -48,14 +48,14 @@ Here's an example PR Title and description:
 > * The script should still be coherent
 > * The fan base should feel more satisfied with the Jacob character when this is re-released on Netflix.
 
-**Labelling the PR**
+**Now you can press submit!**
 
-* Make sure you choose a `Milestone` on the right side panel, and set it equal to the same one specified on the issue that the PR fixes
-* Add the label `pr – needs review` on the right side panel
-* Assign a Scratch Team developer to the PR for review. Only Scratch Team members are allowed to review PRs and merge them. Any of the following team members can be assigned for review:
+Once you've submitted, leave a comment on the PR requesting a Scratch Team member to review it – only Scratch Team members are allowed to review PRs and merge them. Any of the following team members can be tagged in your comment for review:
   * [![](https://avatars.githubusercontent.com/u/747641?v=3&s=30)](https://github.com/thisandagain) [thisandagain](https://github.com/thisandagain)
   * [![](https://avatars.githubusercontent.com/u/1512021?v=3&s=30)](https://github.com/rschamp) [rschamp](https://github.com/rschamp)
   * [![](https://avatars.githubusercontent.com/u/1815772?v=3&s=30)](https://github.com/mewtaylor) [mewtaylor](https://github.com/mewtaylor)
+
+Once we see the comment, we will label the PR as `pr - needs review`, and assign ourselves to it.
 
 ### Pull Request Review ###
 
