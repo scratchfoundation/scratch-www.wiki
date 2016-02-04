@@ -1,12 +1,12 @@
 If you would like to work on a bug fix, awesome!
 
-When you make your way over to the [issues](https://github.com/LLK/scratch-www/issues) section, feel free to take a look at any bugs that do not have an assignee yet.
+When you make your way over to the [issues](https://github.com/LLK/scratch-www/issues) section, feel free to take a look at any bugs that do not have an assignee yet. If you want to work on a bug, please leave a comment on it saying that you will work on it.
 
 #### How to choose a bug to work on ####
 
 If you are new to the Scratch repo, we recommend starting out by taking a bug with the label `first bug`. These are generally easy-to-fix bugs. So, they are good ways to get acquainted with the style of the repo. Beyond that, choose bugs with the `help wanted` label. 
 
-When choosing a bug to assign yourself, make sure to look at the priority level (provided as a label) and milestone – the sooner a milestone date is the better it is to choose, and the higher a priority level a bug is the better it is to choose.
+When choosing a bug to work on, make sure to look at the priority level (provided as a label) and milestone – the sooner a milestone date is the better it is to choose, and the higher a priority level a bug is the better it is to choose.
 
 #### How we classify bugs’ priorities ####
 
