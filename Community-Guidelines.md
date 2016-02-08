@@ -5,4 +5,4 @@ The same guidelines that apply to Scratch apply to how we all work together here
 * **Be honest.** Don’t try to spread rumors, or otherwise try to trick our community.
 * **Help keep the repo friendly.** If you think a comment is mean, insulting, or otherwise inappropriate, [send us an email](mailto:help@scratch.mit.edu) to let us know about it. Please include the following at the beginning of your subject line: `[scratch-www]`.
 
-Scratch welcomes people of all ages, races, ethnicities, religions, sexual orientations, and gender identities.
+Scratch welcomes people of all ages, levels of experience, races, ethnicities, religions, sexual orientations, and gender identities.
