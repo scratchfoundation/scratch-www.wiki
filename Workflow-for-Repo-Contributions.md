@@ -2,7 +2,7 @@ Feature development in scratch-www is currently reserved for Scratch Team member
 
 ### Working on Bugs ###
 
-Awesome! You have a bug you want to work on! Here is the general, step-wise workflow for fixing and a bug, and getting it merged into the scratch-www codebase:
+Awesome! You have a bug you want to work on! Below is the general, step-wise workflow for fixing and a bug, and getting it merged into the scratch-www codebase, and [here](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/) is an external article that goes over a very similar process in a detailed, step-by-step manner.
 
 1. Make sure you have a [fork](https://help.github.com/articles/fork-a-repo/) of the scratch-www repo to work off of
 2. Switch to the `develop` branch of scratch-www, and pull down the latest changes from [upstream](https://github.com/LLK/scratch-www)
