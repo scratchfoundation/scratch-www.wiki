@@ -1,3 +1,17 @@
+== Homepage ==
+=== Choose a row at random ===
+* Welcome to Scratch
+* Scratch News
+* Featured Projects
+* Featured Studios
+* Projects Curated By X
+* Scratch Design Studio
+* Recently Shared Projects
+* What the Community is Remixing
+* What the Community is Loving
+==== Should be able to click a project ====
+==== Should be able to use nav arrows in the row ====
+
 == When signed in... ==
 === Clicking on username in top right should open dropdown menu ===
 * Menu should contain:
