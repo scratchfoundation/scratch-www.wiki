@@ -5,6 +5,9 @@
 == Test Plan ==
 
 === Most Important Workflows/ Test Cases ===
+[https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows]
+
+=== All Test Cases ===
 
 ==== When signed in... ====
 ===== Clicking on username in top right should open dropdown menu =====
