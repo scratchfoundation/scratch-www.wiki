@@ -23,15 +23,15 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 
 ===== Discuss should take you to the Forums =====
 
-====== When signed in as a mod... ======
+===== When signed in as a mod... =====
 * Discuss should take you to the Forums
 ** Discuss Scratch
 *** Reports (if you made it to the right page, this link should exist to click)
 
-====== When signed in as a New Scratcher... ======
+===== When signed in as a New Scratcher... =====
 
 
-====== When signed in as a Scratcher... ======
+===== When signed in as a Scratcher... =====
 
 ==== When signed out... ====
 ===== Join Scratch should open a dialogue box and allow you to register a new account =====
