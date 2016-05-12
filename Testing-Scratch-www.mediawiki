@@ -4,8 +4,7 @@
 
 == Test Plan ==
 
-=== Most Important Workflows/ Test Cases ===
-[https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows]
+=== [https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows/ Test Cases] ===
 
 === All Test Cases ===
 
