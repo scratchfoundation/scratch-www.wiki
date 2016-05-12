@@ -29,7 +29,22 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 * Discuss Scratch
 ** Reports (if you made it to the right page, this link should exist to click)
 
-===== When signed in as a New Scratcher or Scratcher... =====
+===== When signed in as a New Scratcher... =====
+====== Profile ======
+====== My Stuff ======
+====== Account Settings ======
+====== Sign Out ======
+
+====== Discuss should take you to the Forums > New Topic Button ======
+* New Scratchers (if you made it to the right page, this link should exist to click)
+** New Topic button should exist
+
+===== When signed in as a Scratcher... =====
+====== Profile ======
+====== My Stuff ======
+====== Account Settings ======
+====== Sign Out ======
+
 ====== Discuss should take you to the Forums > New Topic Button ======
 * New Scratchers (if you made it to the right page, this link should exist to click)
 ** New Topic button should exist
