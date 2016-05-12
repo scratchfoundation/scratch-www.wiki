@@ -4,6 +4,8 @@
 
 == Test Plan ==
 
+Scratch-www does not have all of the back-end behaviour for the later steps in these test cases. Most of that code lives on scratchr2. For example, you should be able to access the log-in fields via scratch-www and you should be able to press the Sign In button, but the actual authentication is handled via scratchr2. For that reason, test cases here focus mainly on interacting with the elements on the homepage and in the navigation bar, and use an incomplete set of steps after that first interaction to verify that the interaction was successful - but they don't cover the full range of behaviour beyond that initial interaction. That behaviour is covered in test plans for scratchr2 and elsewhere.
+
 === Most Important Workflows/ Test Cases ===
 * [https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows/ Test Cases]
 
@@ -17,10 +19,34 @@
 ** Account Settings
 ** Sign Out
 
+===== Create should take you to the editor =====
+
+===== Discuss should take you to the Forums =====
+
+====== When signed in as a mod... ======
+* Discuss should take you to the Forums
+** Discuss Scratch
+*** Reports (if you made it to the right page, this link should exist to click)
+
+====== When signed in as a New Scratcher... ======
+
+
+====== When signed in as a Scratcher... ======
+
 ==== When signed out... ====
 ===== Join Scratch should open a dialogue box and allow you to register a new account =====
 ===== Sign In should open a dropdown menu and allow you to log in to Scratch =====
 
-==== Create should take you to the editor ====
+===== Create should take you to the editor =====
+* Sign In in upper right
+* Tips Window opens
+
+===== Discuss should take you to the Forums =====
+* Discuss Scratch
+** Discussion Home
+** Scratch
+====== Welcome to Scratch =====
+* Announcements
+* New Scratchers (if you made it to the right page, this link should exist to click)
+
 ==== Explore should take you to the Explore page ====
-==== Discuss should take you to the Forums ====
