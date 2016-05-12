@@ -1,7 +1,4 @@
-== Testing Scratch-www ==
-
 === Testing Pages ===
-Why is there no ToC
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide Testing Guide]
 * [https://github.com/LLK/scratch-www/wiki/Testing-Checklist Testing Checklist]
 
