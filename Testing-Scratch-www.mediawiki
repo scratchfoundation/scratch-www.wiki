@@ -1,3 +1,6 @@
+= Testing Scratch-www =
+This page is for information related to QA'ing the scratch-www repo.
+
 == Testing Pages ==
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide Testing Guide]
 * [https://github.com/LLK/scratch-www/wiki/Testing-Checklist Testing Checklist]
