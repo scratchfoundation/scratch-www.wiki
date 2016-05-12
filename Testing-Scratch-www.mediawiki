@@ -11,6 +11,17 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 
 === All Test Cases ===
 
+==== Homepage ====
+* Welcome to Scratch
+* Scratch News
+* Featured Projects
+* Featured Studios
+* Projects Curated By X
+* Scratch Design Studio
+* Recently Shared Projects
+* What the Community is Remixing
+* What the Community is Loving
+
 ==== When signed in... ====
 
 ===== Create should take you to the editor =====
