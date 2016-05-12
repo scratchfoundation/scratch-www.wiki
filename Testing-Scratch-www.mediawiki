@@ -12,12 +12,6 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 === All Test Cases ===
 
 ==== When signed in... ====
-===== Clicking on username in top right should open dropdown menu =====
-* Menu should contain:
-** Profile
-** My Stuff
-** Account Settings
-** Sign Out
 
 ===== Create should take you to the editor =====
 ====== Should be able to click Share button ======
@@ -25,11 +19,23 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 * Username in upper left
 
 ===== When signed in as a mod... =====
+===== Clicking on username in top right should open dropdown menu =====
+* Menu should contain:
+** Profile
+** My Stuff
+** Account Settings
+** Sign Out
 ====== Discuss should take you to the Forums > Reports ======
 * Discuss Scratch
 ** Reports (if you made it to the right page, this link should exist to click)
 
 ===== When signed in as a New Scratcher... =====
+===== Clicking on username in top right should open dropdown menu =====
+* Menu should contain:
+** Profile
+** My Stuff
+** Account Settings
+** Sign Out
 ====== Profile ======
 ====== My Stuff ======
 ====== Account Settings ======
@@ -40,6 +46,12 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 ** New Topic button should exist
 
 ===== When signed in as a Scratcher... =====
+===== Clicking on username in top right should open dropdown menu =====
+* Menu should contain:
+** Profile
+** My Stuff
+** Account Settings
+** Sign Out
 ====== Profile ======
 ====== My Stuff ======
 ====== Account Settings ======
