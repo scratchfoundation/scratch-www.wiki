@@ -20,16 +20,19 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 ** Sign Out
 
 ===== Create should take you to the editor =====
+* Should be able to click Share button
+** Share should fail if your email is not confirmed, but the button should exist regardless
+* Username in upper left
 
 ===== When signed in as a mod... =====
 * Discuss should take you to the Forums
 ** Discuss Scratch
 *** Reports (if you made it to the right page, this link should exist to click)
 
-===== When signed in as a New Scratcher... =====
-
-
-===== When signed in as a Scratcher... =====
+===== When signed in as a New Scratcher or Scratcher... =====
+* Discuss should take you to the Forums
+** New Scratchers (if you made it to the right page, this link should exist to click)
+*** New Topic button should exist
 
 ==== When signed out... ====
 ===== Join Scratch should open a dialogue box and allow you to register a new account =====
@@ -46,5 +49,6 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 ====== Welcome to Scratch ======
 * Announcements
 * New Scratchers (if you made it to the right page, this link should exist to click)
+** New Topic button should not exist
 
 ==== Explore should take you to the Explore page ====
