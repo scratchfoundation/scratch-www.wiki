@@ -7,12 +7,12 @@
 === Most Important Workflows/ Test Cases ===
 
 ==== When signed in... ====
-* Clicking on username in top right should open dropdown menu
-** Menu should contain:
-*** Profile
-*** My Stuff
-*** Account Settings
-*** Sign Out
+===== Clicking on username in top right should open dropdown menu =====
+* Menu should contain:
+** Profile
+** My Stuff
+** Account Settings
+** Sign Out
 
 ==== When signed out... ====
 ===== Join Scratch should open a dialogue box and allow you to register a new account =====
