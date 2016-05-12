@@ -21,8 +21,6 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 
 ===== Create should take you to the editor =====
 
-===== Discuss should take you to the Forums =====
-
 ===== When signed in as a mod... =====
 * Discuss should take you to the Forums
 ** Discuss Scratch
@@ -45,7 +43,7 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 * Discuss Scratch
 ** Discussion Home
 ** Scratch
-===== Welcome to Scratch =====
+====== Welcome to Scratch ======
 * Announcements
 * New Scratchers (if you made it to the right page, this link should exist to click)
 
