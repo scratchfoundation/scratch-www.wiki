@@ -101,3 +101,9 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 ** New Topic button should not exist
 
 ==== Explore should take you to the Explore page ====
+
+=== About link ===
+=== Help link ===
+=== Search bar ===
+=== Message icon (envelope) ===
+=== My Stuff icon (folder) ===
