@@ -18,8 +18,8 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 ** Share should fail if your email is not confirmed, but the button should exist regardless
 * Username in upper left
 
-===== When signed in as a mod... =====
-===== Clicking on username in top right should open dropdown menu =====
+===== As a mod... =====
+====== Clicking on username in top right should open dropdown menu ======
 * Menu should contain:
 ** Profile
 ** My Stuff
@@ -29,8 +29,8 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 * Discuss Scratch
 ** Reports (if you made it to the right page, this link should exist to click)
 
-===== When signed in as a New Scratcher... =====
-===== Clicking on username in top right should open dropdown menu =====
+===== As a New Scratcher... =====
+====== Clicking on username in top right should open dropdown menu ======
 * Menu should contain:
 ** Profile
 ** My Stuff
@@ -45,8 +45,8 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 * New Scratchers (if you made it to the right page, this link should exist to click)
 ** New Topic button should exist
 
-===== When signed in as a Scratcher... =====
-===== Clicking on username in top right should open dropdown menu =====
+===== As a Scratcher... =====
+====== Clicking on username in top right should open dropdown menu ======
 * Menu should contain:
 ** Profile
 ** My Stuff
