@@ -12,6 +12,7 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 === All Test Cases ===
 
 ==== Homepage ====
+===== Project Rows =====
 * Welcome to Scratch
 * Scratch News
 * Featured Projects
@@ -21,6 +22,16 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 * Recently Shared Projects
 * What the Community is Remixing
 * What the Community is Loving
+====== Should be able to click a project ======
+====== Should be able to use nav arrows in the row ======
+
+===== Footer Links =====
+* List of links
+====== Should be able to click the link ======
+
+===== Language =====
+* List of languages
+====== Choose a language ======
 
 ==== When signed in... ====
 
