@@ -1,12 +1,16 @@
-== Testing Pages ==
+== Testing Pages for Developers ==
+=== Testing Guide for Bugfixes ===
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes Testing Guide for Bugfixes]
+=== Testing Checklist ===
 * [https://github.com/LLK/scratch-www/wiki/Testing-Checklist Testing Checklist]
 
 == Test Process & Automated Testing ==
 * Test Cases in a PR message should be added to the Test Plans
 * The Most Important Workflows automated tests should pass for every PR
 
-=== Automated Test Locations and Conventions ===
+=== Automated Tests ===
+==== Locations ====
+==== Conventions ====
 
 == Test Plan ==
 
