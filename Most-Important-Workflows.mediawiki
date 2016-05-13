@@ -1,3 +1,5 @@
+These are the workflows we will automate first and which will be run most often. The idea is that they won't ever give "false positives", because if the tests are broken they need to be updated immediately, and if the test fails, the new commit should not be checked in.
+
 == Homepage ==
 === Project Rows: Choose a row at random ===
 * Welcome to Scratch
