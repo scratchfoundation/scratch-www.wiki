@@ -2,6 +2,12 @@
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes Testing Guide for Bugfixes]
 * [https://github.com/LLK/scratch-www/wiki/Testing-Checklist Testing Checklist]
 
+== Test Process & Automated Testing ==
+* Test Cases in a PR message should be added to the Test Plans
+* The Most Important Workflows automated tests should pass for every PR
+
+=== Automated Test Locations and Conventions ===
+
 == Test Plan ==
 
 Scratch-www does not have all of the back-end behaviour for the later steps in these test cases. Most of that code lives on scratchr2. For example, you should be able to access the log-in fields via scratch-www and you should be able to press the Sign In button, but the actual authentication is handled via scratchr2. For that reason, test cases here focus mainly on interacting with the elements on the homepage and in the navigation bar, and use an incomplete set of steps after that first interaction to verify that the interaction was successful - but they don't cover the full range of behaviour beyond that initial interaction. That behaviour is covered in test plans for scratchr2 and elsewhere.
