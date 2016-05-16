@@ -1,3 +1,9 @@
+<details>
+<summary>2) `ssh jiggler`</summary>
+If this command works, you will see something like `<username>@jiggler:~$` in the terminal after some lines of text are displayed.
+If the command doesn't work, you may have out-of-date ssh keys or you may never have been set-up with access to jiggler. You should talk to Colby, message him on slack, or email scratchr-sysadmin@media.mit.edu.
+</details>
+
 == Testing Pages for Developers ==
 === Testing Guide for Bugfixes ===
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes Testing Guide for Bugfixes]
