@@ -1,3 +1,9 @@
+<script src="https://gist.github.com/Illvili/4e31fa2f48856d56507b.js"></script>
+
+<div class="toccolours mw-collapsible" style="width:400px">
+This text is collapsible. blah
+</div>
+
 == Testing Pages for Developers ==
 === Testing Guide for Bugfixes ===
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes Testing Guide for Bugfixes]
