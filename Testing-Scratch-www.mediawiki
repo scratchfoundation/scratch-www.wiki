@@ -1,3 +1,8 @@
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+This text is not collapsible; but the next is collapsible and hidden by default:
+<div class="mw-collapsible-content">{{Lorem}}</div>
+</div>
+
 == Testing Pages for Developers ==
 === Testing Guide for Bugfixes ===
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes Testing Guide for Bugfixes]
