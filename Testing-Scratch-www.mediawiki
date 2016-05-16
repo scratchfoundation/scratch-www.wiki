@@ -1,6 +1,6 @@
 <div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
 This text is not collapsible; but the next is collapsible and hidden by default:
-<div class="mw-collapsible-content">{{Lorem}}</div>
+<div class="mw-collapsible-content">blah blah</div>
 </div>
 
 == Testing Pages for Developers ==
