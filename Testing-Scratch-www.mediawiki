@@ -1,8 +1,3 @@
-<div class="mw-collapsible">
-This text is not collapsible; but the next is collapsible and hidden by default:
-<div class="mw-collapsible-content">blah blah</div>
-</div>
-
 == Testing Pages for Developers ==
 === Testing Guide for Bugfixes ===
 * [https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes Testing Guide for Bugfixes]
