@@ -26,8 +26,8 @@ These are the workflows we will automate first and which will be run most often.
 ** My Stuff
 ** Account Settings
 ** Sign Out
-== Message/ Envelope Icon should take you to messages ==
-== Folder/ My Stuff Icon should take you to My Stuff ==
+=== Message/ Envelope Icon should take you to messages ===
+=== Folder/ My Stuff Icon should take you to My Stuff ===
 
 == When signed out... ==
 === Join Scratch should open a dialogue box and allow you to register a new account ===
