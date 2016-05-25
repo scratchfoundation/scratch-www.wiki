@@ -21,7 +21,8 @@ These are the workflows we will automate first and which will be run most often.
 * [https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows/ Test Cases]
 
 === All Test Cases ===
-
+==== /create URL ====
+* Going to https://scratch.ly/create, whether signed in or out, should redirect you to the project editor with the Tips window open
 ==== Homepage ====
 ===== Project Rows =====
 * Welcome to Scratch
@@ -47,6 +48,7 @@ These are the workflows we will automate first and which will be run most often.
 ==== When signed in... ====
 
 ===== Create should take you to the editor =====
+* The tips window should be closed
 ====== Should be able to click Share button ======
 ** Share should fail if your email is not confirmed, but the button should exist regardless
 * Username in upper left
