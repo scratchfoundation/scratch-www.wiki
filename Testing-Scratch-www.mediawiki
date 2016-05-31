@@ -19,8 +19,16 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 === Most Important Workflows/ Test Cases ===
 These are the workflows we will automate first and which will be run most often. The idea is that they won't ever give "false positives", because if the tests are broken they need to be updated immediately, and if the test fails, the new commit should not be checked in.
 * [https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows/ Test Cases]
-
-=== All Test Cases ===
+=== All Test Cases: Conference Site ===
+==== Login on homepage should still work ==== 
+* You don't have to sign in to the conference site, but you should still be able to sign in on the homepage
+* Homepage should still detect if you're logged in
+==== The /conference/schedule page should include tabs for different days of the conference ====
+===== The schedule should have clickable schedule sections that each link to a details page =====
+* Some sections will not be clickable if they have no details (and should consequently have no different hover state)
+====== The /conference/:id/details page should show info on conference sessions ======
+===== The "back to full schedule" link should bring you back to the day the detailed event occurs on =====
+=== All Test Cases: Homepage ===
 ==== /create URL ====
 * Going to https://scratch.ly/create, whether signed in or out, should redirect you to the project editor with the Tips window open
 ==== Homepage ====
