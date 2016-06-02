@@ -3,21 +3,11 @@ Testing takes 2 forms in this repo – browser testing, and unit testing.
 ### Browser Tests ###
 
 We currently support the following browsers in scratch-www:
-##### Windows
 - Chrome (Latest - 2 versions)
 - Firefox (Latest - 2 versions)
 - Safari (Latest - 2 versions)
 - Internet Explorer 10+
 - Microsoft Edge (Latest - 2 versions)
-
-##### Mac OS
-- Chrome (Latest - 2 versions)
-- Firefox (Latest - 2 versions)
-- Safari (Latest - 2 versions)
-
-##### Linux
-- Chrome (Latest - 2 versions)
-- Firefox (Latest - 2 versions)
 
 #### Browser Testing your own bugfix ####
 When submitting a bugfix PR, make sure you test it on a browser to confirm it's working for you locally first. We recommend testing on at least 2-3 browsers before submitting a PR, if possible. The exceptions to this rule would be if:
