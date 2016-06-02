@@ -3,7 +3,7 @@ You’re at Scratch’s open source web client wiki! Here you can find informati
 
 **Here are some resources to get familiar with how this repository works:**
 * [Style Guide](https://github.com/LLK/scratch-www/wiki/Style-Guide)
-* [Testing Guide](https://github.com/LLK/scratch-www/wiki/Testing-Guide)
+* [Testing Guide](https://github.com/LLK/scratch-www/wiki/Testing-Guide-for-Bugfixes)
 * [Localization Guide](https://github.com/LLK/scratch-www/wiki/Localization-Guide)
 * [Map of the repository](https://github.com/LLK/scratch-www/wiki/Repo-Map)
 * [React basics](https://facebook.github.io/react/)
