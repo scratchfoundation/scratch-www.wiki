@@ -10,7 +10,7 @@ We currently support the following browsers in scratch-www:
 - Internet Explorer 10+
 - Microsoft Edge (Latest - 2 versions)
 
-#### Mac OS
+##### Mac OS
 - Chrome (Latest - 2 versions)
 - Firefox (Latest - 2 versions)
 - Safari (Latest - 2 versions)
