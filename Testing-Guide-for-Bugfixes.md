@@ -2,7 +2,7 @@ Testing takes 2 forms in this repo – browser testing, and unit testing.
 
 ### Browser Tests ###
 
-We currently support the following browsers in scratch-www:
+We currently [support the following browsers](https://github.com/LLK/scratch-ops/wiki/Compatibility-&-Support) in scratch-www:
 - Chrome (Latest - 2 versions)
 - Firefox (Latest - 2 versions)
 - Safari (Latest - 2 versions)
