@@ -47,6 +47,11 @@ These are the workflows we will automate first and which will be run most often.
 * What the Community is Loving
 ====== Should be able to click a project ======
 ====== Should be able to use nav arrows in the row ======
+===== Teacher Banner =====
+====== Should only show up if the user is a teacher ======
+====== Should say the teacher's username in the banner ======
+====== Should contain three button links to resources ======
+* Should 
 
 ===== Footer Links =====
 * List of links
