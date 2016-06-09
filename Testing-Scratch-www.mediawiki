@@ -33,7 +33,7 @@ These are the workflows we will automate first and which will be run most often.
 ===== The "back to full schedule" link should bring you back to the day the detailed event occurs on =====
 === All Test Cases: Homepage ===
 ==== /create URL ====
-* Going to https://scratch.ly/create, whether signed in or out, should redirect you to the project editor with the Tips window open
+* Going to https://<homepage>/create, whether signed in or out, should redirect you to the project editor with the Tips window open
 ==== Homepage ====
 ===== Project Rows =====
 * Welcome to Scratch
@@ -129,7 +129,27 @@ These are the workflows we will automate first and which will be run most often.
 * New Scratchers (if you made it to the right page, this link should exist to click)
 ** New Topic button should not exist
 
-==== Explore should take you to the Explore page ====
+=== All Test Cases: Explore ===
+==== Explore ====
+===== `Project` and `Studio` tabs should alter links in results to projects and studios respectively =====
+===== Category sub-navigation links should alter results to match category types =====
+===== Grid =====
+* Thumbnails for projects should load
+* Thumbnails for studios should load
+* Project titles should link to the project pages
+* Studio title should link to the studio pages
+* The "Load More" button should load more projects in the grid
+
+=== All Test Cases: Search ===
+==== Search ====
+===== The search term should be displayed in the box header =====
+===== `Project` and `Studio` tabs should alter links in results to projects and studios respectively =====
+===== Grid =====
+* Thumbnails for projects should load
+* Thumbnails for studios should load
+* Project titles should link to the project pages
+* Studio title should link to the studio pages
+* The "Load More" button should load more projects in the grid
 
 === About link ===
 === Help link ===
