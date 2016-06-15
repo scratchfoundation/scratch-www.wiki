@@ -35,6 +35,21 @@ These are the workflows we will automate first and which will be run most often.
 ==== /create URL ====
 * Going to https://<homepage>/create, whether signed in or out, should redirect you to the project editor with the Tips window open
 ==== Homepage ====
+===== Default States =====
+Before session information (whether user is signed in/ out) is retrieved from a cookie, some UI elements should appear in their default state.
+====== Default Project Rows ======
+* The default project rows are the same as the signed in/ out project rows
+====== Default Footer ======
+* The default Footer (the links to other pages, the language menu) should be the same as the signed in/ out footer.
+====== Default Nav Bar ======
+* The default navbar should look like the regular navbar, but without...
+** When Signed Out: The Sign In/ Join Scratch links
+** When Signed In: The username & Messages & My Stuff icon
+* The other elements should be spread out slightly to fill the space those elements would normally occupy
+====== Default Splash Header ======
+* The default Splash header should not have...
+** When Signed Out: The video or Scratch Cat & friends
+** When Signed In: The What's Happening or Scratch News
 ===== Project Rows =====
 * Welcome to Scratch
 * Scratch News
