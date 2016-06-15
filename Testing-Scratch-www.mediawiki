@@ -39,7 +39,7 @@ These are the workflows we will automate first and which will be run most often.
 Before session information (whether user is signed in/ out) is retrieved from a cookie, some UI elements should appear in their default state.
 ====== Default Project Rows ======
 * The default project rows are the same as the signed in/ out project rows
-====== Default Footer ======
+====== Default Footer & Language Menu ======
 * The default Footer (the links to other pages, the language menu) should be the same as the signed in/ out footer.
 ====== Default Nav Bar ======
 * The default navbar should look like the regular navbar, but without...
