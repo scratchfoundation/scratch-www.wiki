@@ -40,6 +40,7 @@ These are the workflows we will automate first and which will be run most often.
 * When there is no existing cookie, the user state should be signed out.
 ===== Default States =====
 Before session information (whether user is signed in/ out) is retrieved from a cookie, some UI elements should appear in their default state.
+* See [https://github.com/LLK/internal-tools-scratch/wiki#testing-resources] > Network Throttling for help with testing default states.
 ====== Default Project Rows ======
 * The default project rows are the same as the signed in/ out project rows
 ====== Default Footer & Language Menu ======
