@@ -35,6 +35,9 @@ These are the workflows we will automate first and which will be run most often.
 ==== /create URL ====
 * Going to https://<homepage>/create, whether signed in or out, should redirect you to the project editor with the Tips window open
 ==== Homepage ====
+===== Cookies =====
+* When user is signed in, that info should be stored in a cookie.
+* When there is no existing cookie, the user state should be signed out.
 ===== Default States =====
 Before session information (whether user is signed in/ out) is retrieved from a cookie, some UI elements should appear in their default state.
 ====== Default Project Rows ======
