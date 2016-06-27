@@ -170,6 +170,53 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 * Studio title should link to the studio pages
 * The "Load More" button should load more projects in the grid
 
+=== All Test Cases: Teacher Join Flow ===
+==== Username/Password Step ====
+* Username Input – An error dialog should appear if:
+** the username is fewer than 3 characters
+** the username is already taken
+** the username is inappropriate
+* Password – An error dialog should appear if:
+** the password is the same as the username
+** the password is "password"
+** the password is fewer than 6 characters
+==== Demographics Step ====
+* Gender Input – an error should appear if:
+** The third option is selected and no text present
+** No option is selected
+==== Name Step ====
+* Both first name and last name fields should be required
+==== Phone Number Step ====
+* Only a valid phone number should work
+* An error should appear if the phone number is not valid
+==== Organization Step ====
+* Organization type
+** "Other" field should only be required if checked
+* Organization url – should not validate the url
+==== Address Step ====
+* Only a valid address should work
+* An error should appear if the address is not valid
+* The state/province field should selectively display a list dependent on the chosen country
+* Zip code should not validate anything, except for being a required input field
+==== Use Scratch Step ====
+* There should be a character count in the bottom right corner as you type
+* The character count should turn orange if more than 300 characters are provided
+* An error should appear if more than 300 characters are provided
+==== Email Step ====
+* An error should appear if:
+** The email address does not appear to be valid
+** Email addresses in the main field and confirmation field do not match
+==== Approval Step ====
+* If your email address is unconfirmed, there should be a card suggesting you confirm your email
+* If you have been invited to a teacher account, there should be a card describing the waiting process
+* No matter what user state, there should a card linking to helpful resources to consider
+==== Error Step ====
+* If at any point there is an unaccounted for server error, this step should be reached
+==== General Notes ====
+* Fields with errors should be highlighted in orange
+* Fields that are in focus should be highlighted in blue
+* Blue question marks in the description should display tooltips if hovered over
+
 === About link ===
 === Help link ===
 === Search bar ===
