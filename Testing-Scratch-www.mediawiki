@@ -207,9 +207,15 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 ** The email address does not appear to be valid
 ** Email addresses in the main field and confirmation field do not match
 ==== Approval Step ====
+* Also referred to as the Waiting Room (`/educators/waiting`)
+* Should be shown whenever teacher visits “My Classes” prior to either:
+** Email verification
+** Completion of waiting period
+===== The waiting room page should contain... =====
 * If your email address is unconfirmed, there should be a card suggesting you confirm your email
 * If you have been invited to a teacher account, there should be a card describing the waiting process
 * No matter what user state, there should a card linking to helpful resources to consider
+
 ==== Error Step ====
 * If at any point there is an unaccounted for server error, this step should be reached
 ==== General Notes ====
