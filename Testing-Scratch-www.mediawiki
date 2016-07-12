@@ -71,13 +71,6 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 * You should be able to see the teacher banner
 * You should be able to see my students' activity in the What's Happening section
 ** The activity is that your students are following each other (after being created)
-* Message icon displays notifications
-** Clicking message icon takes you to Messages page
-====== User Profile ======
-* You should be able to view your profile from the dropdown on the navbar
-* You should be able to comment on your own profile
-====== My Stuff ======
-* You should be able to view My Stuff from the dropdown on the navbar
 ====== My Classes ======
 * You should be able to view My Classes from the dropdown on the navbar
 ====== Teacher Banner ======
