@@ -66,20 +66,6 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 * What the Community is Loving
 ====== Should be able to click a project ======
 ====== Should be able to use nav arrows in the row ======
-===== Homepage for Educators =====
-* You should be able to sign in as a teacher
-* You should be able to see the teacher banner
-* You should be able to see my students' activity in the What's Happening section
-** The activity is that your students are following each other (after being created)
-====== My Classes ======
-* You should be able to view My Classes from the dropdown on the navbar
-====== Teacher Banner ======
-* Should only show up if the user is a teacher
-* Should say the teacher's username in the banner 
-* Should contain three button links to resources
-** Educators FAQ
-** My Classes
-** Resources?
 
 ===== Footer Links =====
 * List of links
@@ -96,6 +82,23 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 ====== Should be able to click Share button ======
 ** Share should fail if your email is not confirmed, but the button should exist regardless
 * Username in upper left
+
+===== As an educator... =====
+* You should be able to sign in as a teacher
+* You should be able to see the teacher banner
+* You should be able to see my students' activity in the What's Happening section
+** The activity is that your students are following each other (after being created)
+====== My Classes ======
+* You should be able to view My Classes from the dropdown on the navbar
+====== Teacher Banner ======
+* Should only show up if the user is a teacher
+* Should say the teacher's username in the banner 
+* Should contain three button links to resources
+** Educators FAQ
+** My Classes
+** Resources?
+
+===== As a student... =====
 
 ===== As a mod... =====
 ====== Clicking on username in top right should open dropdown menu ======
