@@ -1,3 +1,26 @@
+### July 8th, 2016
+#### Enhancements
+* Added Search/Explore pages ([#559](https://github.com/LLK/scratch-www/pull/559))
+* Added Landing page for Teachers ([]())
+* Added Registration Flow for Teacher Accounts Beta ([#596](https://github.com/LLK/scratch-www/pull/596))
+* Added Teacher Accounts FAQ ([#582](https://github.com/LLK/scratch-www/pull/582))
+* Upgraded to React 15 ([#516](https://github.com/LLK/scratch-www/pull/516))
+* Re-style static pages, and add new ones ([#542](https://github.com/LLK/scratch-www/pull/542), [#542](https://github.com/LLK/scratch-www/pull/512))
+* Add an "initial state" to the homepage ([#539](https://github.com/LLK/scratch-www/pull/539))
+
+#### Bugfixes
+* Shuffle top loved and top remixed ([#562](https://github.com/LLK/scratch-www/pull/562))
+* Sign out without having to reload the page ([#553](https://github.com/LLK/scratch-www/pull/553))
+* Fixed squished news items ([#568](https://github.com/LLK/scratch-www/pull/568))
+* Fixed padding issue with hovering on the nav bar ([#594](https://github.com/LLK/scratch-www/pull/594))
+
+**Shout out to the contributors who helped us on this update:**
+* [@TheGrits](https://github.com/TheGrits)
+* [@St19Galla](https://github.com/St19Galla)
+* [@rthorn](https://github.com/rthorn)
+
+***
+
 ### April 28th, 2016
 #### Enhancements
 * Added Scratch Conference 2016 pages ([#429](https://github.com/LLK/scratch-www/pull/429), [#437](https://github.com/LLK/scratch-www/pull/437), [#439](https://github.com/LLK/scratch-www/pull/439), [#444](https://github.com/LLK/scratch-www/pull/444))
