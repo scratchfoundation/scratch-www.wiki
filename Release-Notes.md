@@ -1,7 +1,7 @@
 ### July 8th, 2016
 #### Enhancements
 * Added Search/Explore pages ([#559](https://github.com/LLK/scratch-www/pull/559))
-* Added Landing page for Teachers ([]())
+* Added Landing page for Teachers ([601](https://github.com/LLK/scratch-www/pull/601))
 * Added Registration Flow for Teacher Accounts Beta ([#596](https://github.com/LLK/scratch-www/pull/596))
 * Added Teacher Accounts FAQ ([#582](https://github.com/LLK/scratch-www/pull/582))
 * Upgraded to React 15 ([#516](https://github.com/LLK/scratch-www/pull/516))
