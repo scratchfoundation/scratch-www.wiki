@@ -188,6 +188,7 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 ** the username is fewer than 3 characters
 ** the username is already taken
 ** the username is inappropriate
+** the username has invalid characters
 * Password – An error dialog should appear if:
 ** the password is the same as the username
 ** the password is "password"
