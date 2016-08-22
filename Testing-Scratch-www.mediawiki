@@ -229,7 +229,7 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 * If you have been invited to a teacher account, there should be a card describing the waiting process
 * No matter what user state, there should a card linking to helpful resources to consider
 
-=== Student Join Flow ===
+=== All Test Cases: Student Join Flow ===
 ==== Teacher gives student shareable link ==== 
 * The link should work when the student is not signed in to any account
 ** Student goes to the link; a "Join this class" button appears in upper right
@@ -245,9 +245,16 @@ If an already class-affiliated student goes to the link…
 ** If the student is in that class, the link takes them to the class profile page
 ** _If the student is in another class, the button still appears, and if they click it they can register a new account, just like the join-flow for when the student is not initially signed in to any scratch account; they are logged into the new account after signing up.
 ** The account that was initially logged in should not be added to this class (with the link), only the newly-created account
-=== Teacher creates student account manually ===
-=== Teacher creates student using CSV upload ===
-
+==== Teacher creates student account manually ====
+* Similar to link join flow
+* Student does not specify username
+* They sign in with teacher's username as their password
+** After initial sign-in they are prompted to change their password
+==== Teacher creates student using CSV upload ====
+* Similar to link join flow
+* Student does not specify username
+* They sign in with teacher's username as their password
+** After initial sign-in they are prompted to change their password
 
 ==== Error Step ====
 * If at any point there is an unaccounted for server error, this step should be reached
