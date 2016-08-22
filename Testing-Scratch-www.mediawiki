@@ -256,9 +256,9 @@ If an already class-affiliated student goes to the link…
 * They sign in with teacher's username as their password
 ** After initial sign-in they are prompted to change their password
 
-==== Error Step ====
+=== Error Step ===
 * If at any point there is an unaccounted for server error, this step should be reached
-==== General Notes ====
+=== General Notes ===
 * Fields with errors should be highlighted in orange
 * Fields that are in focus should be highlighted in blue
 * Blue question marks in the description should display tooltips if hovered over
