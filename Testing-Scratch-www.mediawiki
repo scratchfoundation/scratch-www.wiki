@@ -229,6 +229,26 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 * If you have been invited to a teacher account, there should be a card describing the waiting process
 * No matter what user state, there should a card linking to helpful resources to consider
 
+=== Student Join Flow ===
+==== Teacher gives student shareable link ==== 
+* The link should work when the student is not signed in to any account
+** Student goes to the link; a "Join this class" button appears in upper right
+** Clicking on the button opens a registration pop-up box
+** Student enters username and password; no other info required
+** The student should automatically have a confirmed email (the teacher's email)
+** After completing registration...
+*** The student is signed in automatically
+When the student is signed in to a Scratch account already, the link should not work
+** _When I am signed in as a mod account, I get the “Join this class” button_
+** _What should the failure mode be?_
+If an already class-affiliated student goes to the link…
+** If the student is in that class, the link takes them to the class profile page
+** _If the student is in another class, the button still appears, and if they click it they can register a new account, just like the join-flow for when the student is not initially signed in to any scratch account; they are logged into the new account after signing up.
+** The account that was initially logged in should not be added to this class (with the link), only the newly-created account
+=== Teacher creates student account manually ===
+=== Teacher creates student using CSV upload ===
+
+
 ==== Error Step ====
 * If at any point there is an unaccounted for server error, this step should be reached
 ==== General Notes ====
