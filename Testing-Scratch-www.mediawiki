@@ -243,6 +243,11 @@ Should have a View All link that takes you to Classes page (public)
 * Fields that are in focus should be highlighted in blue
 * Blue question marks in the description should display tooltips if hovered over
 
+=== All test cases: Student Join Flow ===
+==== Manually (teacher uses + New Student button) ====
+==== Shareable Link ====
+==== CSV Upload ====
+
 === About link ===
 === Help link ===
 === Search bar ===
