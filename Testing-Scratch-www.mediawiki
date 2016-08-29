@@ -4,7 +4,7 @@
 === Testing Checklist ===
 * [https://github.com/LLK/scratch-www/wiki/Testing-Checklist Testing Checklist]
 === Testing Conventions ===
-* Includes what should be tested post-deploy; the things that depend on connections between scratchr2 and scratch-www
+* Includes what should be tested post-deploy; the things that depend on connections between scratchr2 and scratch-www that can't be tested on staging
 ** [https://github.com/LLK/scratchr2/wiki/Testing-Conventions#what-should-be-tested-post-deployment]
 
 == Test Process & Automated Testing ==
