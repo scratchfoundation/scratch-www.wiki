@@ -97,8 +97,16 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 ** Educators FAQ
 ** My Classes
 ** Resources?
+====== My Classes Project Row ======
+_Should be present on homepage for Teachers_
+Should have a View All link that takes you to Classes page (public)
 
 ===== As a student... =====
+* You should be able to sign in as a student
+* You should be able to see fellow classmates' & teacher’s activity in the What's Happening section
+** The activity is that your fellow classmates & teacher auto-follow you, and you them (after being created)
+====== My Class ======
+* You should be able to view My Class from the dropdown on the navbar
 
 ===== As a mod... =====
 ====== Clicking on username in top right should open dropdown menu ======
@@ -188,7 +196,6 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 ** the username is fewer than 3 characters
 ** the username is already taken
 ** the username is inappropriate
-** the username has invalid characters
 * Password – An error dialog should appear if:
 ** the password is the same as the username
 ** the password is "password"
@@ -229,36 +236,9 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 * If you have been invited to a teacher account, there should be a card describing the waiting process
 * No matter what user state, there should a card linking to helpful resources to consider
 
-=== All Test Cases: Student Join Flow ===
-==== Teacher gives student shareable link ==== 
-* The link should work when the student is not signed in to any account
-** Student goes to the link; a "Join this class" button appears in upper right
-** Clicking on the button opens a registration pop-up box
-** Student enters username and password; no other info required
-** The student should automatically have a confirmed email (the teacher's email)
-** After completing registration...
-*** The student is signed in automatically
-When the student is signed in to a Scratch account already, the link should not work
-** _When I am signed in as a mod account, I get the “Join this class” button_
-** _What should the failure mode be?_
-If an already class-affiliated student goes to the link…
-** If the student is in that class, the link takes them to the class profile page
-** _If the student is in another class, the button still appears, and if they click it they can register a new account, just like the join-flow for when the student is not initially signed in to any scratch account; they are logged into the new account after signing up.
-** The account that was initially logged in should not be added to this class (with the link), only the newly-created account
-==== Teacher creates student account manually ====
-* Similar to link join flow
-* Student does not specify username
-* They sign in with teacher's username as their password
-** After initial sign-in they are prompted to change their password
-==== Teacher creates student using CSV upload ====
-* Similar to link join flow
-* Student does not specify username
-* They sign in with teacher's username as their password
-** After initial sign-in they are prompted to change their password
-
-=== Error Step ===
-* If at any point there is an unaccounted for server error, this step should be reached
-=== General Notes ===
+==== Error Step ====
+* If at any point there is an unaccounted for server error, this step should be reached; however, this page should never be reached because no unaccounted for errors should occur
+==== General Notes ====
 * Fields with errors should be highlighted in orange
 * Fields that are in focus should be highlighted in blue
 * Blue question marks in the description should display tooltips if hovered over
