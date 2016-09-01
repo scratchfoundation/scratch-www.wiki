@@ -35,6 +35,9 @@ These are the workflows we will automate first and which will be run most often.
 
 == Scratch logo should redirect to homepage ==
 == Create should take you to the editor ==
+* Create should be on the page
+* When you click Create, you should be redirected to the URL for the editor
+* When you go to the URL you are redirected to, the editor should load
 == Explore should take you to the Explore page ==
 == Discuss should take you to the Forums ==
 == About should take you to the About page ==
