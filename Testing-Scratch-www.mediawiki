@@ -75,6 +75,16 @@ Before session information (whether user is signed in/ out) is retrieved from a 
 * List of languages
 ====== Choose a language ======
 
+==== Signing in ====
+* A new teacher account should be able to sign in
+* A new student should be able to sign in, regardless of method their account was created
+* A new mod/ scratch team member should be able to sign in
+* A new scratcher should be able to sign in
+* A scratcher should be able to sign in
+* An existing mod/ scratch team member should be able to sign in
+* An existing teacher account should be able to sign in
+* An existing student account should be able to sign in
+
 ==== When signed in... ====
 
 ===== Create should take you to the editor =====
