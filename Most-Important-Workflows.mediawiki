@@ -37,7 +37,7 @@ These are the workflows we will automate first and which will be run most often.
 == Create should take you to the editor ==
 === Create should be on the page ===
 === When you click Create, you should be redirected to the URL for the editor ===
-==== When you are not signed in, Create's URL should have the Tips Window in it ====
+==== [When you are not signed in, Create's URL should have the Tips Window in it](https://github.com/LLK/scratch-www/blob/develop/test/integration/check_navbar_links.js) ====
 * The Tips Window should open when you are redirected to the editor
 === When you go to the URL you are redirected to, the editor should load ===
 == Explore should take you to the Explore page ==
