@@ -22,6 +22,8 @@ Scratch-www does not have all of the back-end behaviour for the later steps in t
 === Most Important Workflows/ Test Cases ===
 These are the workflows we will automate first and which will be run most often. The idea is that they won't ever give "false positives", because if the tests are broken they need to be updated immediately, and if the test fails, the new commit should not be checked in.
 * [https://github.com/LLK/scratch-www/wiki/Most-Important-Workflows Most Important Workflows/ Test Cases]
+=== All Test Cases: Thing to Try Page ===
+* [https://github.com/LLK/scratch-www/wiki/Test-Plan-for-Things-to-Try-page]
 === All Test Cases: Conference Site ===
 ==== Login on homepage should still work ==== 
 * You don't have to sign in to the conference site, but you should still be able to sign in on the homepage
