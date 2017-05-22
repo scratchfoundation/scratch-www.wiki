@@ -10,6 +10,9 @@
 == Test Process & Automated Testing ==
 * Test Cases in a PR message should be added to the Test Plans
 * The Most Important Workflows automated tests should pass for every PR
+* Smoke-tests should be tested every milestone
+  * New smoke-tests cases can be created from the Smoke-testing article
+  * See [https://github.com/LLK/scratchr2/wiki/Smoke-Testing-Test-Cases]
 
 === Automated Tests ===
 * [https://github.com/LLK/scratch-www/wiki/Automated-Tests]
