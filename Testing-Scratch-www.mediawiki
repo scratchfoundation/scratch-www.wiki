@@ -12,8 +12,7 @@
 * The Most Important Workflows automated tests should pass for every PR
 
 === Automated Tests ===
-==== Locations ====
-==== Conventions ====
+* [https://github.com/LLK/scratch-www/wiki/Automated-Tests]
 
 == Test Plan ==
 
