@@ -7,7 +7,8 @@
 
 ## Running the tests
 ### Using tap
-* From the command-line: `$ node_modules/.bin/tap ./test/integration/smoke-testing/test_statistics_page.js --timeout=3600`
+* Run all tests in the smoke-testing directory from the command-line: `$ make smoke`
+* To run a single file from the command-line: `$ node_modules/.bin/tap ./test/integration/smoke-testing/test_statistics_page.js --timeout=3600`
   * The timeout var is for the length of the entire tap test-suite; if you are getting a timeout error, you may need to adjust this value (some of the Selenium tests take a while to run)
 ### Using sauce
 * [TBD]
