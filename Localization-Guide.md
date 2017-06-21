@@ -72,4 +72,4 @@ So, for the word “About” it might look like:
 
 ***
 
-*If you are interested in becoming a translator for Scratch, please visit our localization portal at http://translate.scratch.mit.edu/.
+*If you are interested in becoming a translator for Scratch, you can find out more at http://wiki.scratch.mit.edu/wiki/How_to_Translate_Scratch.
