@@ -70,6 +70,37 @@ The brief description should not be longer than 4 words total, and if it is more
 So, for the word “About” it might look like:
 `id: ‘general.about’`
 
+## Setting up Transifex for new views (pages)
+When a new view with localization is added, the file needs to be initialized with Transifex to make it available for translators.
+
+**In scratch-www**: 
+If you have the tx command line utility available, you can use the `tx set` command to set the source file for the view. For example, to add a new resources called 'tips':
+```
+> tx set --source -r scratch-website.tips-l10njson -l en --type KEYVALUEJSON src/views/tips/l10n.json
+```
+If you don't have access to the command line tool, you can edit the `.tx/config` file directly. The block for the tips resource looks like:
+```
+[scratch-website.tips-l10njson]
+source_file = src/views/tips/l10n.json
+source_lang = en
+type = KEYVALUEJSON
+```
+You can also push the file up to transifex manually if you have developer access:
+```
+> tx push -r scratch-website.tips-l10njson -s
+```
+
+**In scratchr2_translations**
+Translations are actually shared via the scratchr2_translations repository. So new translations resources need to be added there as well. Edit the config file in the scratchr2_translations repo in `www/.tx`. For a new page called tips you would add:
+```
+[scratch-website.tips-l10njson]
+file_filter = translations/scratch-website.tips-l10njson/<lang>.json
+source_lang = en
+type = KEYVALUEJSON
+```
+
+The convention for the resource name is: `scratch-website.<view>-<l10n file name without the dot>` `scratch-website` is the id of the project on transifex.
+
 ***
 
 *If you are interested in becoming a translator for Scratch, you can find out more at http://wiki.scratch.mit.edu/wiki/How_to_Translate_Scratch.
