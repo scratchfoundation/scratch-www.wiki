@@ -6,7 +6,7 @@ A milestone captures the new features and bugs that are expected to be implement
 Milestones are shared across many repositories and projects, both public and private.
 
 ## Releases
-A release happens when we publish all the changes in a milestone to Scratch, usually a week or so after the freeze date. How long after the freeze depends on how long it takes to test everything, and sometimes external factors – such a big event, like a Scratch conference – will play a role in deciding exactly when to deploy.
+A release happens when we publish all the changes in a milestone to Scratch, usually a week or so after the freeze date. How long after the freeze exactly depends on how long it takes to test everything, and sometimes external factors – such as a big event, like a Scratch conference – will play a role in deciding exactly when to deploy.
 
 Releases happen across many repositories in the Scratch project, both public and private. Even if all the features and bugs associated with this particular public repository (`scratch-www`) look ready to go, it won't be released until everything else in our other repositories is ready too.
 
