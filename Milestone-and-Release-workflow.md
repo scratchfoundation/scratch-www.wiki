@@ -1,7 +1,7 @@
 Scratch is released on a monthly schedule. 
 
 ## Milestones
-A milestone captures the new features and bugs that are expected to be implemented for a particular release. The date associated with a milestone is the date when we _freeze_ the code. When we freeze, we stop merging new changes to allow for testing of the milestone, and to allow for spontaneous singing of hit song “Let it go”. Following the freeze there is a week or two of testing to make sure everything is ok before we merge the changes into the **Master** branch. During this time PRs for the next milestone will be left unmerged to allow for testing of the current milestone. 
+A milestone captures the new features and bugs that are expected to be implemented for a particular release. The date associated with a milestone is the date when we _freeze_ the code. When we freeze, we stop merging new changes to allow for testing of the milestone, and to allow for spontaneous singing of the hit song “Let it go”. Following the freeze there is a week or two of testing to make sure everything is ok before we merge the changes into the **Master** branch. During this time PRs for the next milestone will be left unmerged to allow for testing of the current milestone. 
 
 Milestones are shared across many repositories and projects, both public and private.
 
