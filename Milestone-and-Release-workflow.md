@@ -11,6 +11,8 @@ A release happens when we publish all the changes in a milestone to Scratch, usu
 Releases happen across many repositories in the Scratch project, both public and private. Even if all the features and bugs associated with this particular public repository (`scratch-www`) look ready to go, it won't be released until everything else in our other repositories is ready too.
 
 ### Localization of Releases
+New and updated strings are pushed to the Transifex server when we freeze the code. When there is a completely new resource (a new page for example), we may manually push the new resource to Transifex ahead of the freeze to give translators a head start. However, the page that uses the strings won't be available until after the release.
+
 Internally we update translations from the Transifex server on a nightly basis. When we build the site for release, the most recent translations will be included. Check out our [Localization Guide](https://github.com/LLK/scratch-www/wiki/Localization-Guide) for more info on that process.
 
 ### Hotfixes
