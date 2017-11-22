@@ -95,7 +95,7 @@ In the jsx:
 ...
 <FormattedMessage 
     id="info.toweldaydesc" 
-    values={toweldayName: <span className='some-class><FormattedMessage id="info.towelday"/></span>}
+    values={{toweldayName: <span className='some-class><FormattedMessage id="info.towelday"/></span>}}
 />
 ```
 ```
@@ -104,7 +104,9 @@ import { injectIntl } from 'react-intl';
 ...
 <FormattedMessage 
     id="info.toweldaydesc"
-    values={toweldayName: props.intl.formatMessage({id: 'info.towelday'})} 
+    values={{
+        toweldayName: props.intl.formatMessage({id: 'info.towelday'})
+    }}
 />
 ... 
 export default injectIntl(<component>);
