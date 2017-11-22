@@ -95,7 +95,9 @@ In the jsx:
 ...
 <FormattedMessage 
     id="info.toweldaydesc" 
-    values={{toweldayName: <span className='some-class><FormattedMessage id="info.towelday"/></span>}}
+    values={{
+        toweldayName: <span className='some-class><FormattedMessage id="info.towelday"/></span>
+    }}
 />
 ```
 ```
