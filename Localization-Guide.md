@@ -70,6 +70,68 @@ The brief description should not be longer than 4 words total, and if it is more
 So, for the word “About” it might look like:
 `id: ‘general.about’`
 
+## Removing FormattedHTMLMessage
+
+In react-intl the `FormattedHTMLMessage` has been deprecated in favor of using `FormattedMessage` with placeholder values. New strings should not include embedded HTML, and we should be actively replacing current uses of FormattedHTMLMessage.
+
+### Examples
+
+#### A string with HTML formatting
+If the current implementation is:
+```
+In l10n.json:
+"info.towelday": "<span class='some-class'>Towel day</span>, an annual commemoration of the life and work of Douglas Adams."
+
+In .jsx:
+<FormattedHTMLMessage id='info.towelday'/>
+```
+Change to:
+```
+In l10n.json:
+"info.towelday": "Towel day",
+"info.toweldaydesc" : "{toweldayName}, an annual commemoration of the life and work of Douglas Adams."
+
+In the jsx:
+...
+<FormattedMessage 
+    id="info.toweldaydesc" 
+    values={toweldayName: <span className='some-class><FormattedMessage id="info.towelday"/></span>}
+/>
+```
+```
+Or import injectIntl, and wrap the exported component:
+import { injectIntl } from 'react-intl';
+...
+<FormattedMessage 
+    id="info.toweldaydesc"
+    values={toweldayName: props.intl.formatMessage({id: 'info.towelday'})} 
+/>
+... 
+export default injectIntl(<component>);
+
+```
+In general, do not split text into two independent strings unless they are unrelated. (e.g., `<span><FormattedMessage id="string1"/></span><FormattedMessage id="string2"/>` in the jsx).  Some languages would translate the phrase putting the placeholder at the end, and that's impossible if the text of the first string is not represented by a placeholder in the second. On the other hand, if the formatted HTML is actually separate sentences or block elements, feel free to just make them separate string ids.
+
+#### A string with a link
+This is very similar to the example above.
+
+If the original is a string that includes a link to a website such as:
+```
+in l10n.json:
+"info.scratchlink": "Take me back to <a href='//scratch.mit.edu'>scratch.mit.edu</a>"
+in jsx:
+<FormattedHTMLMessage id="info.scratchlink"/>
+```
+That changes to:
+```
+in l10n.json:
+"info.scratchlinktext": "Take me back to {scratchLink}"
+in jsx:
+<FormattedMessage 
+    id='info.scratchlinktext'
+    values={{scratchLink: <a href='//scratch.mit.edu'>scratch.mit.edu</a>}}
+/>
+```
 ## Setting up Transifex for new views (pages)
 When a new view with localization is added, the file needs to be initialized with Transifex to make it available for translators.
 
