@@ -96,7 +96,11 @@ In the jsx:
 <FormattedMessage 
     id="info.toweldaydesc" 
     values={{
-        toweldayName: <span className='some-class><FormattedMessage id="info.towelday"/></span>
+        toweldayName: (
+            <span className='some-class'>
+                <FormattedMessage id="info.towelday" />
+            </span>
+        )
     }}
 />
 ```
@@ -107,7 +111,11 @@ import { injectIntl } from 'react-intl';
 <FormattedMessage 
     id="info.toweldaydesc"
     values={{
-        toweldayName: props.intl.formatMessage({id: 'info.towelday'})
+        toweldayName: (
+            <span className='some-class'>
+                {this.props.intl.formatMessage({id: 'info.towelday'})}
+            </span>
+        )
     }}
 />
 ... 
@@ -133,7 +141,13 @@ in l10n.json:
 in jsx:
 <FormattedMessage 
     id='info.scratchlinktext'
-    values={{scratchLink: <a href='//scratch.mit.edu'>scratch.mit.edu</a>}}
+    values={{
+        scratchLink: (
+            <a href='//scratch.mit.edu'>
+                scratch.mit.edu
+            </a>
+        )
+    }}
 />
 ```
 ## Setting up Transifex for new views (pages)
