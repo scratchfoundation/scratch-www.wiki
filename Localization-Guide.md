@@ -1,7 +1,7 @@
 Making Scratch accessible to communities beyond those who speak English is very important to us. We make a lot of effort to make sure as many parts of our site are localized into as many different languages as we can. Part of our localization efforts involve making sure we properly tag all text on our website so that it can be translated by our localization community*.
 
 In order to make Scratch translatable, we use a React plugin called [react-intl](http://formatjs.io/react/). React-intl provides components in which you can wrap text on the website, which it then uses to look up translations for that text (we currently use the [beta for v2](https://github.com/yahoo/react-intl/releases/tag/v2.0.0-beta-1) version of this plugin). For static text inside of components, react-intl provides us the `FormatMessage` component to use. For instance, say we have the following text on Scratch:
-```
+```jsx
 var React = require('react');
 
 var HitchhikersGalaxyGuide = React.createClass({
@@ -19,7 +19,7 @@ var HitchhikersGalaxyGuide = React.createClass({
 ```
 
 If we wanted to make this translatable, we would turn it into the following:
-```
+```jsx
 var React = require('react');
 var FormattedMessage = require('react-intl').FormattedMessage;
 
@@ -78,20 +78,20 @@ In react-intl the `FormattedHTMLMessage` has been deprecated in favor of using `
 
 #### A string with HTML formatting
 If the current implementation is:
-```
-In l10n.json:
+```jsx
+// In l10n.json:
 "info.towelday": "<span class='some-class'>Towel day</span>, an annual commemoration of the life and work of Douglas Adams."
 
-In .jsx:
+// In .jsx:
 <FormattedHTMLMessage id='info.towelday'/>
 ```
 Change to:
-```
-In l10n.json:
+```jsx
+// In l10n.json:
 "info.towelday": "Towel day",
 "info.toweldaydesc" : "{toweldayName}, an annual commemoration of the life and work of Douglas Adams."
 
-In the jsx:
+// In the jsx:
 ...
 <FormattedMessage 
     id="info.toweldaydesc" 
@@ -104,8 +104,8 @@ In the jsx:
     }}
 />
 ```
-```
-Or import injectIntl, and wrap the exported component:
+```jsx
+// Or import injectIntl, and wrap the exported component:
 import { injectIntl } from 'react-intl';
 ...
 <FormattedMessage 
@@ -128,17 +128,17 @@ In general, do not split text into two independent strings unless they are unrel
 This is very similar to the example above.
 
 If the original is a string that includes a link to a website such as:
-```
-in l10n.json:
+```jsx
+// in l10n.json:
 "info.scratchlink": "Take me back to <a href='//scratch.mit.edu'>scratch.mit.edu</a>"
-in jsx:
+// in jsx:
 <FormattedHTMLMessage id="info.scratchlink"/>
 ```
 That changes to:
-```
-in l10n.json:
+```jsx
+// in l10n.json:
 "info.scratchlinktext": "Take me back to {scratchLink}"
-in jsx:
+// in jsx:
 <FormattedMessage 
     id='info.scratchlinktext'
     values={{
