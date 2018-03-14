@@ -53,7 +53,6 @@ Here's an example PR Title and description:
 Once you've submitted, leave a comment on the PR requesting a Scratch Team member to review it – only Scratch Team members are allowed to review PRs and merge them. Any of the following team members can be tagged in your comment for review:
   * [![](https://avatars.githubusercontent.com/u/747641?v=3&s=30)](https://github.com/thisandagain) [thisandagain](https://github.com/thisandagain)
   * [![](https://avatars.githubusercontent.com/u/1512021?v=3&s=30)](https://github.com/rschamp) [rschamp](https://github.com/rschamp)
-  * [![](https://avatars.githubusercontent.com/u/1815772?v=3&s=30)](https://github.com/mewtaylor) [mewtaylor](https://github.com/mewtaylor)
   * [![](https://avatars.githubusercontent.com/u/399209?v=3&s=30)](https://github.com/chrisgarrity) [chrisgarrity](https://github.com/chrisgarrity)
 
 Once we see the comment, we will label the PR as `pr - needs review`, and assign ourselves to it.
