@@ -181,6 +181,15 @@ type = KEYVALUEJSON
 
 The convention for the resource name is: `scratch-website.<view>-<l10n file name without the dot>` `scratch-website` is the id of the project on transifex.
 
+## Transifex Language mappings
+For the most part Transifex supports locale codes that use the [ISO two letter language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) optionally followed by underscore locale. For example, 'es', 'es_MX', 'es_419', 'es_ES', etc. Traditionally Scratch has used only the two letter language code with three letter codes for languages that do not have a two letter code (e.g., Fruilian: fur). However there are a few cases where Scratch uses language + locale. These include places where there are different writing systems such as Chinese and Japanese. It also includes places where there are substantial differences in the language between regions, **and** we have enough volunteer translators to be able to maintain multiple translations such as Portuguese and Brazilian Portuguese.
+
+There is one additional hitch associated with languages that include locale. While the standards specify that underscore separates the two parts, browser standards specify that hyphen specifies the parts. So the locale in the browser will be specified as 'pt-br', not 'pt_BR'. For this reason when we download the translated files we want them to be named for the browser. Transifex supports this in the transifex config file with the `lang_map` option:
+```
+lang_map = zh_CN:zh-cn, zh_TW:zh-tw, pt_BR:pt-br, es_419:es-419, aa_DJ:aa-dj
+```
+When a language is added in transifex with the locale, we need to add it to the lang_map so that the downloaded file is named correctly.
+
 ***
 
 *If you are interested in becoming a translator for Scratch, you can find out more at http://wiki.scratch.mit.edu/wiki/How_to_Translate_Scratch.
