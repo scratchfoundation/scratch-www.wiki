@@ -12,7 +12,6 @@ You’re at Scratch’s open source web client wiki! Here you can find informati
 **Here are some ways you can contribute to this repository:**
 * [Report bugs](https://github.com/LLK/scratch-www/wiki/Reporting-Bugs)
 * [Work on bugs and make pull requests](https://github.com/LLK/scratch-www/wiki/Workflow-for-Repo-Contributions)
-  * Make sure to check out how to [assign yourself bugs](https://github.com/LLK/scratch-www/wiki/Assigning-Yourself-Bugs) too.
 
 ***
 
