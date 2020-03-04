@@ -1,3 +1,11 @@
+_**NOTE: ChrisG and Ben revised our Contributor Guidelines in March 2020; a draft is here: https://github.com/LLK/scratch-ops/wiki/%5BDRAFT%5D-Contributor-Guidelines**_
+
+_**If/when it is released, it will make this page somewhat obsolete. We should consider revising or deleting it.**_
+
+
+***
+
+
 Feature development in scratch-www is currently reserved for Scratch Team members only. However, we could use a lot of help here with fixing bugs as they arise!
 
 ### Working on Bugs ###
